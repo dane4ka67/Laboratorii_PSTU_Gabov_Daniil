@@ -1,6 +1,3 @@
-// lab11.cpp — упрощённая версия
-// Лаба 11: одно- и двунаправленный списки + вариант 8
-
 #include <iostream>
 #include <cstdlib>
 #include <ctime>
